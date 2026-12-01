@@ -1,42 +1,56 @@
-<!-- ================= HEADER ================= -->
+<!-- ================= ANIMATED HEADER ================= -->
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:172554,50:8B5CF6,100:C4B5FD&height=220&section=header&text=HASINI%20VANGALA&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=Aspiring%20Software%20Developer&descAlignY=58&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:172554,40:7C3AED,100:C4B5FD&height=230&section=header&text=VANGALA%20HASINI&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=Computer%20Science%20%7C%20Software%20Development&descSize=17&descAlignY=60&animation=fadeIn" width="100%"/>
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=23&duration=2800&pause=900&color=A78BFA&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub+Profile!;Computer+Science+Engineering+Student;Python+%7C+Java+%7C+Web+Development;Building+Ideas+into+Real+Projects;Always+Learning+Something+New!" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=22&duration=2500&pause=800&color=A78BFA&center=true&vCenter=true&width=650&lines=Hello!+Welcome+to+my+GitHub;Aspiring+Software+Developer;Python+%7C+Java+%7C+Web+Development;Building+Projects+with+Passion;Learning+Today%2C+Innovating+Tomorrow!" />
 
 </div>
 
 ---
 
-<!-- ================= ABOUT ME ================= -->
+<!-- ================= ABOUT ================= -->
 
 <h2 align="center">💜 ABOUT ME</h2>
 
+<div align="center">
 <img align="right" width="260" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"/>
+</div>
 
-Hello! I'm **Hasini Vangala**, a Computer Science Engineering student passionate about software development and technology.
+Hi! I'm **Hasini Vangala**, a B.Tech Computer Science and Engineering student passionate about technology, programming and software development.
 
-- 🎓 B.Tech 3rd Year – Computer Science Engineering
-- 💻 Aspiring Software Developer
-- 🌱 Exploring Full Stack Development
-- 🧠 Interested in problem solving and building applications
-- 🚀 Love transforming ideas into useful projects
-- 📚 Always learning and improving my technical skills
-- 📩 Email: vangalahasini1@gmail.com
+- 🎓 B.Tech CSE – 3rd Year
+- 🏫 Kamala Institute of Technology and Science (KITS)
+- 📊 Current GPA: 8.2
+- 💻 Programming: Python and Java
+- 🌱 Exploring Software and Full Stack Development
+- 🔍 Interested in Data Analytics, Cloud Computing and Machine Learning
+- 🎯 Focused on building practical applications and improving problem-solving skills.
 
 <br clear="right"/>
 
 ---
 
-<!-- ================= SKILLS ================= -->
+<!-- ================= EDUCATION ================= -->
+
+<h2 align="center">🎓 EDUCATION</h2>
+
+| Qualification | Institution | Score |
+|---|---|---|
+| B.Tech CSE | KITS | 8.2 GPA |
+| Intermediate | SR College | 95% |
+| SSC | SR Prime School | 8.7 |
+
+---
+
+<!-- ================= PROGRAMMING ================= -->
 
 <h2 align="center">💻 PROGRAMMING LANGUAGES</h2>
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,java,js,html,css&theme=light" />
+<img src="https://skillicons.dev/icons?i=python,java,html,css,js&theme=light"/>
 
 </div>
 
@@ -44,31 +58,38 @@ Hello! I'm **Hasini Vangala**, a Computer Science Engineering student passionate
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=html,css,js&theme=light" />
+<img src="https://skillicons.dev/icons?i=html,css,js&theme=light"/>
 
 </div>
 
-<h2 align="center">⚙️ BACKEND & DATABASE</h2>
+<h2 align="center">⚙️ DATABASE & BACKEND TECHNOLOGIES</h2>
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=php,firebase,supabase,mysql&theme=light" />
+<img src="https://skillicons.dev/icons?i=mysql,firebase,php&theme=light"/>
 
 </div>
 
-<h2 align="center">🛠️ TOOLS & TECHNOLOGIES</h2>
+<h2 align="center">🛠️ DEVELOPER TOOLS</h2>
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,vercel&theme=light" />
+<img src="https://skillicons.dev/icons?i=vscode,git,github,vercel&theme=light"/>
 
 </div>
+
+<p align="center">
+<img src="https://img.shields.io/badge/Problem%20Solving-7C3AED?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Data%20Analytics-172554?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Cloud%20Computing-A78BFA?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Machine%20Learning-C4B5FD?style=for-the-badge&labelColor=172554"/>
+</p>
 
 ---
 
 <!-- ================= PROJECTS ================= -->
 
-<h2 align="center">🚀 FEATURED PROJECTS</h2>
+<h2 align="center">🚀 MY FEATURED PROJECTS</h2>
 
 <table>
 <tr>
@@ -76,59 +97,50 @@ Hello! I'm **Hasini Vangala**, a Computer Science Engineering student passionate
 
 <h3 align="center">📚 ScholarDesk</h3>
 
-<div align="center">
+<p align="center">Student Productivity Dashboard</p>
 
-Student Productivity Dashboard
+A student dashboard designed to organize academic activities in one place.
 
-</div>
-
-A student-focused platform to organize academic activities and improve productivity.
-
-**Features:**
-- Student dashboard
+**Key Features**
+- Personalized student dashboard
 - Timetable management
 - Assignment tracking
 - Attendance calculator
 - Exam countdown
-- Reminders
+- Reminders and notifications
 
-**Technologies:** HTML, CSS, JavaScript, Supabase
-
-<div align="center">
-
+<p align="center">
 <a href="https://scholar-desk-omega.vercel.app">
-<img src="https://img.shields.io/badge/LIVE_DEMO-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white"/>
+<img src="https://img.shields.io/badge/LIVE%20DEMO-7C3AED?style=for-the-badge&logo=vercel&logoColor=white"/>
 </a>
+</p>
 
+<p align="center">
 <a href="https://github.com/vangalahasini/ScholarDesk">
-<img src="https://img.shields.io/badge/SOURCE_CODE-172554?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub%20Repository-172554?style=for-the-badge&logo=github"/>
 </a>
+</p>
 
-</div>
 </td>
-
 <td width="50%">
 
 <h3 align="center">📔 Smart Diary</h3>
 
-<div align="center">
+<p align="center">Personal Digital Diary Application</p>
 
-Personal Digital Diary Application
+A personal diary application to record memories and manage daily activities.
 
-</div>
-
-A digital diary application designed to securely manage personal memories and daily activities.
-
-**Features:**
-- User login and signup
-- Diary entry management
-- Image uploads
+**Key Features**
+- Login and signup
+- Diary text and image uploads
 - Voice assistant
 - Mood detection
-- Calendar and reminders
-- Dashboard analytics
+- Calendar events
+- Dashboard charts
+- Themes and reminders
+- Backup and restore
 
-**Technologies:** HTML, CSS, JavaScript, Firebase
+**Technologies:** HTML, CSS, JavaScript, PHP, MySQL, Firebase
 
 </td>
 </tr>
@@ -138,29 +150,32 @@ A digital diary application designed to securely manage personal memories and da
 
 <h3 align="center">💰 Expense Tracker</h3>
 
-A simple application to record and monitor daily expenses.
+<p align="center">Personal Expense Management</p>
 
-**Features:**
-- Add expenses
-- Track total spending
+An application to record daily expenses and monitor total spending.
+
+**Key Features**
+- Add daily expenses
+- Track total amount spent
 - Manage expense records
-- View spending summaries
+- Simple user interface
 
 **Technologies:** HTML, CSS, JavaScript
 
 </td>
-
 <td width="50%">
 
-<h3 align="center">🔐 Password Generator</h3>
+<h3 align="center">🧠 General Knowledge Quiz</h3>
 
-A tool to generate random and secure passwords.
+<p align="center">Interactive Quiz Application</p>
 
-**Features:**
-- Random password generation
-- Custom password length
-- Character selection
-- Simple user interface
+A simple quiz application designed to test general knowledge.
+
+**Key Features**
+- Three quiz questions
+- Answer selection
+- Score calculation
+- Final score display
 
 **Technologies:** HTML, CSS, JavaScript
 
@@ -172,21 +187,111 @@ A tool to generate random and secure passwords.
 
 <!-- ================= EXPERIENCE ================= -->
 
-<h2 align="center">🏆 EXPERIENCE & LEARNING</h2>
+<h2 align="center">💼 INTERNSHIPS & PROFESSIONAL EXPERIENCE</h2>
 
-- **Decode Labs** – Artificial Intelligence Virtual Internship
-- **Thiranex EduTech LLP** – Full Stack Development Internship
-- **Deloitte** – Data Analytics Job Simulation
-- **CodeAlpha** – Python Programming Internship Opportunity
+<table>
+<tr>
+<th>Organization</th>
+<th>Program</th>
+<th>Year</th>
+</tr>
+<tr>
+<td>Thiranex</td>
+<td>Full Stack Development Internship</td>
+<td>2026</td>
+</tr>
+<tr>
+<td>Decode Labs</td>
+<td>Python Internship</td>
+<td>2026</td>
+</tr>
+<tr>
+<td>Deloitte</td>
+<td>Data Analytics Job Simulation</td>
+<td>2026</td>
+</tr>
+<tr>
+<td>Google</td>
+<td>Google Ambassador Program</td>
+<td>2026</td>
+</tr>
+<tr>
+<td>TCS iON</td>
+<td>Course Completion</td>
+<td>2026</td>
+</tr>
+<tr>
+<td>30 Days Power BI</td>
+<td>Course Completion</td>
+<td>2026</td>
+</tr>
+<tr>
+<td>CodeAlpha</td>
+<td>Internship</td>
+<td>2026</td>
+</tr>
+</table>
 
-<h2 align="center">📜 CERTIFICATIONS & ACHIEVEMENTS</h2>
+---
 
-- Foundation Course on Applied Machine Learning and AI – CII
-- Generative AI Foundations – AWS Academy
-- Python Essentials 2 – Cisco Networking Academy
-- Trust and Security with Google Cloud – Google Cloud
-- GenAI Powered Data Analytics Job Simulation – TATA / Forage
-- Hack2Skill Prompt Wars – Rank 9 of 264 participants
+<!-- ================= CERTIFICATIONS ================= -->
+
+<h2 align="center">🏆 CERTIFICATIONS & ACHIEVEMENTS</h2>
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/Thiranex-Full%20Stack%20Development-7C3AED?style=flat-square"/>
+<img src="https://img.shields.io/badge/Decode%20Labs-Python%20Internship-172554?style=flat-square"/>
+<img src="https://img.shields.io/badge/Deloitte-Data%20Analytics-A78BFA?style=flat-square"/>
+<img src="https://img.shields.io/badge/Google-Ambassador%20Program-C4B5FD?style=flat-square"/>
+<img src="https://img.shields.io/badge/TCS%20iON-Course%20Completion-7C3AED?style=flat-square"/>
+<img src="https://img.shields.io/badge/Power%20BI-30%20Days%20Course-172554?style=flat-square"/>
+<img src="https://img.shields.io/badge/CodeAlpha-Internship-A78BFA?style=flat-square"/>
+
+</div>
+
+---
+
+<!-- ================= LANGUAGES ================= -->
+
+<h2 align="center">🌐 LANGUAGES</h2>
+
+<p align="center">
+English • Telugu • Hindi
+</p>
+
+---
+
+<!-- ================= PERSONALITY ================= -->
+
+<h2 align="center">✨ STRENGTHS & INTERESTS</h2>
+
+<table>
+<tr>
+<td width="50%">
+
+<h3 align="center">💪 Strengths</h3>
+
+- Problem Solving
+- Quick Learner
+- Team Collaboration
+- Communication Skills
+- Creativity
+- Adaptability
+
+</td>
+<td width="50%">
+
+<h3 align="center">🎨 Interests</h3>
+
+- Listening to Music
+- Watching Movies
+- Sketching and Creative Activities
+- Travel and Exploration
+
+</td>
+</tr>
+</table>
 
 ---
 
@@ -196,25 +301,13 @@ A tool to generate random and secure passwords.
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=vangalahasini&show_icons=true&hide_border=true&bg_color=172554&title_color=C4B5FD&text_color=FFFFFF&icon_color=A78BFA&rank_icon=github"/>
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=vangalahasini&show_icons=true&hide_border=true&bg_color=172554&title_color=C4B5FD&text_color=FFFFFF&icon_color=A78BFA"/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vangalahasini&layout=compact&hide_border=true&bg_color=172554&title_color=C4B5FD&text_color=FFFFFF"/>
+<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vangalahasini&layout=compact&hide_border=true&bg_color=172554&title_color=C4B5FD&text_color=FFFFFF"/>
 
 <br/><br/>
 
-<img width="70%" src="https://streak-stats.demolab.com?user=vangalahasini&theme=tokyonight&hide_border=true&background=172554&ring=A78BFA&fire=C4B5FD&currStreakLabel=FFFFFF"/>
-
-</div>
-
----
-
-<!-- ================= CONTRIBUTIONS ================= -->
-
-<h2 align="center">🐍 MY CONTRIBUTION JOURNEY</h2>
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/vangalahasini/vangalahasini/output/github-contribution-grid-snake.svg" width="100%" alt="Contribution animation"/>
+<img width="65%" src="https://streak-stats.demolab.com?user=vangalahasini&theme=tokyonight&hide_border=true&background=172554&ring=A78BFA&fire=C4B5FD"/>
 
 </div>
 
@@ -222,28 +315,30 @@ A tool to generate random and secure passwords.
 
 <!-- ================= CONNECT ================= -->
 
-<h2 align="center">🌐 CONNECT WITH ME</h2>
+<h2 align="center">🤝 LET'S CONNECT</h2>
 
 <div align="center">
 
 <a href="https://github.com/vangalahasini">
-<img src="https://img.shields.io/badge/GitHub-172554?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-Visit%20Profile-172554?style=for-the-badge&logo=github"/>
 </a>
 
 <a href="https://www.linkedin.com/">
-<img src="https://img.shields.io/badge/LinkedIn-8B5CF6?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<img src="https://img.shields.io/badge/LinkedIn-Connect-7C3AED?style=for-the-badge&logo=linkedin"/>
 </a>
 
 <a href="mailto:vangalahasini1@gmail.com">
-<img src="https://img.shields.io/badge/Email-C4B5FD?style=for-the-badge&logo=gmail&logoColor=172554"/>
+<img src="https://img.shields.io/badge/Email-Contact%20Me-A78BFA?style=for-the-badge&logo=gmail"/>
 </a>
 
 </div>
 
 <div align="center">
 
-<h3>✨ Learning • Creating • Innovating ✨</h3>
+<h3>💜 Thank You for Visiting My Profile!</h3>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:C4B5FD,50:8B5CF6,100:172554&height=120&section=footer"/>
+<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=500&size=18&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=500&lines=Keep+Learning;Keep+Building;Keep+Growing!" />
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:172554,50:7C3AED,100:C4B5FD&height=120&section=footer"/>
 
 </div>
